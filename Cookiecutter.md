@@ -1,5 +1,3 @@
-# Cookiecutter
-
 ## Introduction
 
 [Cookiecutter](https://cookiecutter.readthedocs.io/en/latest/) is a tool that templates variables defined in a _cookiecutter-config-file.yml_ into template fields that reference those variables, like `{{cookiecutter.repo_name}}`.

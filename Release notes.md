@@ -1,5 +1,3 @@
-# Release notes
-
 ## 0.4.0
 
 - Fix security on resetting a password. Receive token as body, not query. PR [#34](https://github.com/tiangolo/full-stack-fastapi-postgresql/pull/34).
