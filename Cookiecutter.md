@@ -1,5 +1,24 @@
 # Cookiecutter
 
+## Introduction
+
+[Cookiecutter](https://cookiecutter.readthedocs.io/en/latest/) is a tool that templates variables defined in a _cookiecutter-config-file.yml_ into template fields that reference those variables, like `{{cookiecutter.repo_name}}`.
+
+Install [Cookiecutter](https://cookiecutter.readthedocs.io/en/latest/) on your system with a package manager, such as [Homebrew](https://brew.sh/) or [pipx](https://pipxproject.github.io/pipx/).
+
+```bash
+brew install cookiecutter
+```
+
+## Run Cookiecutter
+
+Go to the directory where you want to create your project and run Cookiecutter:
+
+```bash
+cd dev
+cookiecutter https://github.com/br3ndonland/full-stack-fastapi-postgresql
+```
+
 ## Generate passwords
 
 You will be asked to provide passwords and secret keys for several components. Open another terminal and run:
